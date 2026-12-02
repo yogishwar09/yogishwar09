@@ -37,12 +37,6 @@
 
 <img src="assets/contributions/contribution-city.svg" width="100%" alt="Night City: one glass tower for every active GitHub day; lit windows equal that day's contributions." />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogishwar09/yogishwar09/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogishwar09/yogishwar09/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/yogishwar09/yogishwar09/output/github-snake-dark.svg" width="100%" alt="A snake eating the real GitHub contribution graph" />
-</picture>
-
 <img src="assets/contributions/green-contribution.svg" width="100%" alt="3D green racing terrain built from the real contribution calendar." />
 
 <img src="assets/glass/guild-header.svg" width="100%" alt="Guild Links" />
